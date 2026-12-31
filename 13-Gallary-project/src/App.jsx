@@ -4,7 +4,7 @@ import React, { useState } from 'react'
 const App = () => {
   
   
-  use
+  uses
   const getdata =async()=>{
     const response = await axios.get('https://picsum.photos/v2/list?page=2&limit=100')
     console.log(response.data);
