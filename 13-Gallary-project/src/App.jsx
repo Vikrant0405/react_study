@@ -39,7 +39,7 @@ const App = () => {
         {printUserdata}
       </div>
 
-      <div className='flex '>
+      <div className='flex jsu'>
         <button>Prev</button>
         <button>Next</button>
       </div>
