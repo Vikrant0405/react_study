@@ -56,7 +56,8 @@ const App = () => {
         <button onClick={()=>{
           // console.log("next");
           setindex(index+1)
-          
+                    setUserData([])
+
 
 
 
