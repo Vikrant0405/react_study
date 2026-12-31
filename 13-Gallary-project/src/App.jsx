@@ -14,7 +14,7 @@ const App = () => {
   return (
     <div className='bg-black p-4 h-screen text-white'>
       <button onClick={getdata} className='bg-green-600 active:sca95 mb-3 px-5 py-2 rounded text-white '>get data</button>
-      <h1>{used}</h1>
+      <h1>{userData}</h1>
     </div>
   
   )
