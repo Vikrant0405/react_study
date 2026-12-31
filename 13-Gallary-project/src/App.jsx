@@ -40,7 +40,7 @@ const App = () => {
         {/* <h1>{index}</h1> */}
 
         <button 
-        style={{opacity: index ==1}}
+        style={{opacity: index ==1 ?}}
         onClick={()=>{
           // console.log("prev");
           if(index>1){
