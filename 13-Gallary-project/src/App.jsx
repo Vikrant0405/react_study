@@ -14,7 +14,7 @@ const App = () => {
   }
 
   useEffect(function(){
-    getdata
+    getdata()
   })
 
   let printUserdata = "No User Available"
