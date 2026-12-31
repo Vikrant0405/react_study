@@ -39,7 +39,7 @@ const App = () => {
         {printUserdata}
       </div>
 
-      <div className=''>
+      <div className='felx'>
         <button>Prev</button>
         <button>Next</button>
       </div>
