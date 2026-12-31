@@ -20,7 +20,7 @@ const App = () => {
         <div className='h-40 w-44 bg-white'>
         <img className='h-full object-cover' src={elem.download_url} alt="" />
       </div>
-      
+      h2
       
       </div>
     })
