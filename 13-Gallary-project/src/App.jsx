@@ -18,6 +18,7 @@ const App = () => {
       
     })
   }
+  el
 
   return (
     <div className='bg-black p-4 h-screen text-white'>
