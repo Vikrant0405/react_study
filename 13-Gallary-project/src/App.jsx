@@ -41,6 +41,7 @@ const App = () => {
 
       <div>
         <button></button>
+        <button></button>
       </div>
     </div>
   
