@@ -4,7 +4,7 @@ import React from 'react'
 const App = () => {
   
   
-  const getdata =()=>{
+  const getdata =as()=>{
     const response =  axios.get('https://picsum.photos/v2/list?page=2&limit=100')
     console.log(response);
     
