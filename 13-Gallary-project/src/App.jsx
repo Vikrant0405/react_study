@@ -40,7 +40,7 @@ const App = () => {
       </div>
 
       <div>
-        <button>Pre</button>
+        <button>Prev</button>
         <button></button>
       </div>
     </div>
