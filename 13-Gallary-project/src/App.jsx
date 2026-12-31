@@ -8,7 +8,7 @@ const App = () => {
   
   
   const getdata =async()=>{
-    const response = await axios.get('')
+    const response = await axios.get()
     setUserData(response.data);
     // console.log(response.data);
     
