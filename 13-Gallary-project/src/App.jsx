@@ -17,7 +17,7 @@ const App = () => {
   if(userData.length>0){
     printUserdata = userData.map(function(elem,idx) {
       return <div>
-        <img src={elem.} alt="" />
+        <img src={elem.do} alt="" />
       </div>
       
     })
