@@ -17,7 +17,7 @@ const App = () => {
   if(userData.length>0){
     printUserdata = userData.map(function(elem,idx) {
       return <div>
-        <img classname='' src={elem.download_url} alt="" />
+        <img classname='h-30 w' src={elem.download_url} alt="" />
       </div>
       
     })
