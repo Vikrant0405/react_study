@@ -8,7 +8,7 @@ const App = () => {
   
   
   const getdata =async()=>{
-    const response = await axios.get(`https://picsum.photos/v2/list?page=${index}&limit=30`)
+    const response = await axios.get(`https://picsum.photos/v2/list?page=${index}&limit=`)
     setUserData(response.data);
     // console.log(response.data);
     
