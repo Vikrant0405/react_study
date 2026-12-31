@@ -6,7 +6,7 @@ const App = () => {
   const [userData,setUserData]=useState([]);
   
   const getdata =async()=>{
-    const response = await axios.get('https://picsum.photos/v2/list?page=2&limit=30')
+    const response = await axios.get('https://picsum.photos/v2/list?page=3&limit=30')
     setUserData(response.data);
     console.log(response.data);
     
