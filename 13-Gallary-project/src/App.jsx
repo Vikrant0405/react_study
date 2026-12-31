@@ -2,7 +2,7 @@ import axios from 'axios';
 import React from 'react'
 
 const App = () => {
-  
+  use
   
   
   const getdata =async()=>{
