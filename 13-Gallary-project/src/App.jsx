@@ -5,7 +5,7 @@ const App = () => {
   
   
   const getdata =async()=>{
-    const response =  axios.get('https://picsum.photos/v2/list?page=2&limit=100')
+    const response = awai axios.get('https://picsum.photos/v2/list?page=2&limit=100')
     console.log(response);
     
   }
