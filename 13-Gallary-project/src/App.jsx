@@ -41,7 +41,7 @@ const App = () => {
 
       <div>
         <button>Prev</button>
-        <button></button>
+        <button>Nesxt</button>
       </div>
     </div>
   
