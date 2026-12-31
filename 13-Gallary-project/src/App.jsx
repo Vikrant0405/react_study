@@ -48,7 +48,7 @@ const App = () => {
 
         }} className='bg-amber-400 text-black rounded px-4 py-2 font-semibold cursor-pointer active:scale-95'>Prev</button>
 
-        <h1>Page {In}</h1>
+        <h1>Page {index}</h1>
 
         <button onClick={()=>{
           // console.log("next");
