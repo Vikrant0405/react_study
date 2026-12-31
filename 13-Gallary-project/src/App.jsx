@@ -40,7 +40,7 @@ const App = () => {
       </div>
 
       <div>
-        butt
+        <button></button>
       </div>
     </div>
   
