@@ -35,7 +35,7 @@ const App = () => {
   return (
     <div className='bg-black p-4 h-screen overflow-auto text-white'>
       {/* <button onClick={getdata} className='bg-green-600 active:scale-95 mb-3 px-5 py-2 rounded text-white '>get data</button> */}
-      <div className='flex flex-wrap gap-3 p-'>
+      <div className='flex flex-wrap gap-3 p-2'>
         {printUserdata}
       </div>
 
