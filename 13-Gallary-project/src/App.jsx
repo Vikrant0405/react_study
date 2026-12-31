@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react'
 const App = () => {
   
   const [userData,setUserData]=useState([]);
-  const [index,settindex]=useState([]);
+  const [index,setindex]=useState([]);
   
   
   const getdata =async()=>{
