@@ -40,8 +40,8 @@ const App = () => {
       </div>
 
       <div className='flex justify-center items-center p-4'>
-        <button className='bg-amber-400 text-black rounded'>Prev</button>
-        <button className='bg-amber-400 text-black rounded'>Next</button>
+        <button className='bg-amber-400 text-black rounded '>Prev</button>
+        <button className='bg-amber-400 text-black rounded '>Next</button>
       </div>
     </div>
   
