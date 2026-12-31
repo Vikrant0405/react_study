@@ -19,7 +19,7 @@ const App = () => {
     getdata()
   },[index])
 
-  let printUserdata = <h3 className='text-gray-600 text-xl'> No User Available</h3>
+  let printUserdata = <h3 className='text-gray-600 text-xl'> LO</h3>
   if(userData.length>0){
     printUserdata = userData.map(function(elem,idx) {
       return <div key={idx}>
