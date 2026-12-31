@@ -5,7 +5,7 @@ const App = () => {
   
   
   const getdata =()=>{
-    const responaxios.get('https://picsum.photos/v2/list?page=2&limit=100')
+    const responseaxios.get('https://picsum.photos/v2/list?page=2&limit=100')
     console.log('aala ');
     
   }
