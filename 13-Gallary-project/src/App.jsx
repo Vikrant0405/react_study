@@ -1,5 +1,5 @@
 import axios from 'axios';
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 
 const App = () => {
   
@@ -13,7 +13,7 @@ const App = () => {
     
   }
 
-  use
+  useEffect
 
   let printUserdata = "No User Available"
   if(userData.length>0){
