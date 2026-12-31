@@ -42,7 +42,7 @@ const App = () => {
       </div>
 
       <div className='flex justify-center gap-6 items-center p-4'>
-          
+        h1
 
         <button onClick={()=>{
           console.log("prev");
