@@ -16,7 +16,7 @@ const App = () => {
   let printUserdata = "No User Available"
   if(userData.length>0){
     printUserdata = userData.map(function(elem,idx) {
-      return <div className='h-40 w-44'>
+      return <div className='h-40 w-44 bg'>
         <img className='h-40' src={elem.download_url} alt="" />
       </div>
       
