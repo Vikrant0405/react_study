@@ -20,7 +20,7 @@ const App = () => {
         <div className='h-40 w-44 overflow-hidden bg-white rounded-xl'>
         <img className='h-full w-full object-cover' src={elem.download_url} alt="" />
       </div>
-      <h2 classmna>{elem.author}</h2>
+      <h2 classna>{elem.author}</h2>
       
       </div>
     })
