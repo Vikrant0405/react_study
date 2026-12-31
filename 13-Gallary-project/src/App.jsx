@@ -1,8 +1,8 @@
 import axios from 'axios';
-import React from 'react'
+import React, { useState } from 'react'
 
 const App = () => {
-  use
+  useState
   
   
   const getdata =async()=>{
