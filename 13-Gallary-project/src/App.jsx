@@ -12,7 +12,7 @@ const App = () => {
   }
 
   let printUserdata = "No User Available"
-  if(userData.length>0)
+  if(userData.length>0){}
 
   return (
     <div className='bg-black p-4 h-screen text-white'>
