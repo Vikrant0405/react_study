@@ -43,12 +43,12 @@ const App = () => {
 
       <div className='flex justify-center gap-6 items-center p-4'>
         <button onClick={()=>{
-
+          log
 
         }} className='bg-amber-400 text-black rounded px-4 py-2 font-semibold cursor-pointer active:scale-95'>Prev</button>
 
         <button onClick={()=>{
-          
+
 
 
         }} className='bg-amber-400 text-black rounded px-4 py-2 font-semibold cursor-pointer active:scale-95'>Next</button>
