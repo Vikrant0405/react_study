@@ -1,6 +1,6 @@
 import React from 'react';
 
-const Card = (props) => {
+const Card = (this.props.) => {
 	return (
 		<div>
 			<a href={elem.url} target='_blank'>
