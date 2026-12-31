@@ -13,7 +13,7 @@ const App = () => {
     
   }
 
-  useEffect
+  useEffect()
 
   let printUserdata = "No User Available"
   if(userData.length>0){
