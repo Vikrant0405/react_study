@@ -53,7 +53,7 @@ const App = () => {
         }} className='bg-amber-400 text-black rounded px-4 py-2 font-semibold cursor-pointer active:scale-95'>Prev</button>
 
         <button onClick={()=>{
-          console.log("next");
+          // console.log("next");
           setindex(index+1)
           
 
