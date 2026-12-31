@@ -17,7 +17,7 @@ const App = () => {
 
   useEffect(function(){
     getdata()
-  },[])
+  },[in])
 
   let printUserdata = <h3 className='text-gray-600 text-xl'> No User Available</h3>
   if(userData.length>0){
