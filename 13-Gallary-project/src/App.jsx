@@ -13,7 +13,9 @@ const App = () => {
 
   let printUserdata = "No User Available"
   if(userData.length>0){
-    printUserdata = userData.map(funct)
+    printUserdata = userData.map(function name(params) {
+      
+    })
   }
 
   return (
