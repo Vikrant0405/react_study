@@ -39,7 +39,7 @@ const App = () => {
         {printUserdata}
       </div>
 
-      <div className='flex justify-center items-center'>
+      <div className='flex justify-center items-center p-'>
         <button>Prev</button>
         <button>Next</button>
       </div>
