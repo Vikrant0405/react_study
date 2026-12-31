@@ -39,7 +39,8 @@ const App = () => {
       <div className='flex justify-center gap-6 items-center p-4'>
         {/* <h1>{index}</h1> */}
 
-        <button onClick={()=>{
+        <button 
+        onClick={()=>{
           // console.log("prev");
           if(index>1){
           setindex(index-1)
