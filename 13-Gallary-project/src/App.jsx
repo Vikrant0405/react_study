@@ -7,7 +7,7 @@ const App = () => {
   
   const getdata =async()=>{
     const response = await axios.get('https://picsum.photos/v2/list?page=2&limit=100')
-    setu(response.data);
+    setUserData(response.data);
     
   }
 
