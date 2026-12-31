@@ -3,7 +3,7 @@ import React, { useState } from 'react'
 
 const App = () => {
   
-  const [userDa,setdata]=useState()
+  const [userData,setdata]=useState()
   
   const getdata =async()=>{
     const response = await axios.get('https://picsum.photos/v2/list?page=2&limit=100')
