@@ -51,7 +51,7 @@ const App = () => {
 
         <button onClick={()=>{
           console.log("next");
-          setindex(index1)
+          setindex(index=)
           
 
 
