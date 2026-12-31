@@ -11,7 +11,7 @@ const App = () => {
     
   }
 
-  let printUserdata = ""
+  let printUserdata = "No User Ava"
 
   return (
     <div className='bg-black p-4 h-screen text-white'>
