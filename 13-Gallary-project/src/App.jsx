@@ -46,7 +46,7 @@ const App = () => {
 
         <button onClick={()=>{
           console.log("prev");
-          if(index)
+          if(index>1)
           setindex(index-1)
           
 
