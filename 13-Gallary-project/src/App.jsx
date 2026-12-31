@@ -17,7 +17,7 @@ const App = () => {
     getdata()
   })
 
-  let printUserdata = <h3> No</h3>
+  let printUserdata = <h3> No User</h3>
   if(userData.length>0){
     printUserdata = userData.map(function(elem,idx) {
       return <div key={idx}>
