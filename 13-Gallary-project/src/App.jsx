@@ -40,6 +40,7 @@ const App = () => {
         {/* <h1>{index}</h1> */}
 
         <button 
+        
         onClick={()=>{
           // console.log("prev");
           if(index>1){
