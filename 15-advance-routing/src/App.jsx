@@ -3,6 +3,7 @@ import Footer from './Components/Footer'
 import Navbar from './Components/Navbar'
 import Home from './Pages/Home'
 import { Routes ,Route } from 'react-router-dom'
+import About from './Pages/About'
 
 const App = () => {
   return (
@@ -10,7 +11,7 @@ const App = () => {
       <Navbar/>
       <Routes>
           <Route path='/' element= {<Home/>}/>
-          <Route path='/About' element= {<Abou}/>
+          <Route path='/About' element= {<About/}/>
           <Route path='/' element= {<Home}/>
 
       </Routes>
