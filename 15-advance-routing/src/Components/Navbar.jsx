@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 
 const Navbar = () => {
@@ -9,7 +10,7 @@ const Navbar = () => {
         <a className='text-lg font-semibold' href="/">Home</a>
         <a className='text-lg font-semibold' href="/About">About</a>
         <a className='text-lg font-semibold' href="/Product">Product</a>
-        <Li
+        <Link
       </div>
     </div>
   )
