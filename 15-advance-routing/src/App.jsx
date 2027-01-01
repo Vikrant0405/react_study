@@ -4,7 +4,7 @@ import Navbar from './Components/Navbar'
 
 const App = () => {
   return (
-    <div classname='h-screen bg-black text'>
+    <div classname='h-screen bg-black text-white'>
       <Navbar/>
       <Footer/>
       
