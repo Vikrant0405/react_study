@@ -1,5 +1,5 @@
 import React from 'react'
-import {  } from "module";
+import {  } from "r";
 
 const App = () => {
   return (
