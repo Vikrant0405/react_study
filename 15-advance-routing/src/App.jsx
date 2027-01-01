@@ -2,7 +2,7 @@ import React from 'react'
 import Footer from './Components/Footer'
 import Navbar from './Components/Navbar'
 import Home from './Pages/Home'
-import { Routes ,Ro } from 'react-router-dom'
+import { Routes ,Rou } from 'react-router-dom'
 
 const App = () => {
   return (
