@@ -3,7 +3,7 @@ import React from 'react'
 const Product = () => {
   return (
     <div>
-      <h1>Pro</h1>
+      <h1>Produ</h1>
     </div>
   )
 }
