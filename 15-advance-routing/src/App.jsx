@@ -4,7 +4,7 @@ import Footer from './Components/Footer'
 const App = () => {
   return (
     <div>
-      <Na
+      <Nab
       <Footer/>
       
     </div>
