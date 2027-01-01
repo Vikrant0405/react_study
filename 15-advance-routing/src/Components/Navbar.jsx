@@ -6,7 +6,7 @@ const Navbar = () => {
       <h2>Coscit</h2>
       <div>
         <a href="http://">Home</a>
-        <a href="http://"></a>
+        <a href="http://">About</a>
         <a href="http://"></a>
       </div>
     </div>
