@@ -3,7 +3,7 @@ import React from 'react'
 const Navbar = () => {
   return (
     <div>
-      <h2></h2>
+      <h2>Coscit</h2>
     </div>
   )
 }
