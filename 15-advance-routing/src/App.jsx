@@ -9,7 +9,7 @@ const App = () => {
     <div className='bg-black text-white h-screen'>
       <Navbar/>
       <Routes>
-          <Route path='/' element= {<Home}/>
+          <Route path='/' element= {<Home/>}/>
           <Route path='/About' element= {<A}/>
           <Route path='/' element= {<Home}/>
 
