@@ -7,9 +7,8 @@ const App = () => {
       <Routes>
           <Route>
 
-            
-          </Route>
 
+          </Route>
       </Routes>
       
     </div>
