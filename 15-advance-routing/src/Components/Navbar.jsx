@@ -8,7 +8,7 @@ const Navbar = () => {
       <h2 className='text-2xl font-bold'>Coscit</h2>
       <div className='flex gap-8'>
         <a >Home</a>
-        <a class>About</a>
+        <>About</a>
         <a classNa>Product</a>
         <Link
       </div>
