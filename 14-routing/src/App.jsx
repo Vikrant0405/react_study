@@ -5,7 +5,7 @@ const App = () => {
   return (
     <div>
       <Routes>
-          <Route P/>
+          <Route pa/>
       </Routes>
       
     </div>
