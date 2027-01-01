@@ -2,7 +2,7 @@ import React from 'react'
 
 const Navbar = () => {
   return (
-    <div class>
+    <div className=''>
       <h2>Coscit</h2>
       <div>
         <a href="http://">Home</a>
