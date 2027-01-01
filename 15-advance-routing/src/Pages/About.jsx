@@ -1,9 +1,11 @@
-import React, { memo } from 'react'
+import React from 'react'
 
 const About = () => {
   return (
-    <div>About</div>
+    <div>
+      
+    </div>
   )
 }
 
-export default memo(About)
+export default About
