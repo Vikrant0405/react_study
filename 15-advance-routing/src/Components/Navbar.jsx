@@ -7,9 +7,9 @@ const Navbar = () => {
     <div className='flex justify-between items-center px-8 py-4 bg-blue-400  '>
       <h2 className='text-2xl font-bold'>Coscit</h2>
       <div className='flex gap-8'>
-        <Link to=>Home</a>
-        <Link to=>About</a>
-        <Link to=>Product</a>
+        <Link to=''>Home</a>
+        <Link to=''>About</a>
+        <Link to=''>Product</a>
         <Link
       </div>
     </div>
