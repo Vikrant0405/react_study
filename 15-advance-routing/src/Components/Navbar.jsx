@@ -4,7 +4,7 @@ const Navbar = () => {
   return (
     <div className='flex justify-between p-5 '>
       <h2>Coscit</h2>
-      <div className='flex ga5'>
+      <div className='flex gap-5'>
         <a href="http://">Home</a>
         <a href="http://">About</a>
         <a href="http://">Contact</a>
