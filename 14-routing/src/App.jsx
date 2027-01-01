@@ -5,7 +5,7 @@ const App = () => {
   return (
     <div>
       <Routes>
-          <Route path='/' element={<}/>
+          <Route path='/' element={<Ho}/>
       </Routes>
       
     </div>
