@@ -2,7 +2,7 @@ import React from 'react'
 
 const Footer = () => {
   return (
-    <div className='absolute bottom-0 w-full bg-blue-400 flex items-center justify-center p'>
+    <div className='absolute bottom-0 w-full bg-blue-400 flex items-center justify-center py-'>
         <h3 >This is footer</h3>
         
       
