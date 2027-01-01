@@ -2,7 +2,7 @@ import React from 'react'
 
 const Footer = () => {
   return (
-    <div className='flex items-center justify-between'>
+    <div className='ab flex items-center justify-between'>
         <h3 >This is footer</h3>
         
       
