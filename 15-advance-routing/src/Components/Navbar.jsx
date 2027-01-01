@@ -8,7 +8,7 @@ const Navbar = () => {
       <div className='flex gap-8'>
         <a className='text-lg font-semibold' href="http://">Home</a>
         <a className='text-lg font-semibold' href="http://">About</a>
-        <a className='text-lg font-semibold' href="http://">Prof</a>
+        <a className='text-lg font-semibold' href="http://">Product</a>
       </div>
     </div>
   )
