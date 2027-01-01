@@ -4,7 +4,7 @@ import Navbar from './Components/Navbar'
 
 const App = () => {
   return (
-    <div className='h-s'>
+    <div className='h-'>
       <Navbar/>
       <Footer/>
       
