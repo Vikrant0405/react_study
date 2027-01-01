@@ -7,7 +7,7 @@ const Navbar = () => {
       <div>
         <a href="http://">Home</a>
         <a href="http://">About</a>
-        <a href="http://">COntact</a>
+        <a href="http://">Contact</a>
       </div>
     </div>
   )
