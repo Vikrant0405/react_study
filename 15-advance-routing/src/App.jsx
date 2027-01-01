@@ -8,7 +8,10 @@ const App = () => {
   return (
     <div className='bg-black text-white h-screen'>
       <Navbar/>
-      <Routes
+      <Routes>
+
+        
+      </Routes>
       <Footer/>
       
     </div>
