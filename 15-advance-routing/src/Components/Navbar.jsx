@@ -2,7 +2,7 @@ import React from 'react'
 
 const Navbar = () => {
   return (
-    <div className='flex justify-between px-8 py4 '>
+    <div className='flex justify-between px-8 py-4 '>
       <h2>Coscit</h2>
       <div className='flex gap-5'>
         <a href="http://">Home</a>
