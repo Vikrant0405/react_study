@@ -5,7 +5,7 @@ const Navbar = (props) => {
     <div>
         <h2>{props.theme}</h2>
         <button onClick={()=> {
-          props.setth
+          props.settheme
         }}>Change Theme</button>
       
     </div>
