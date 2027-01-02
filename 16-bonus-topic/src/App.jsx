@@ -5,7 +5,7 @@ const App = () => {
   const [theme , setTheme] = useState('light')
   return (
     <div>
-      <h1>Theme is {}</h1>
+      <h1>Theme is {the}</h1>
       
     </div>
   )
