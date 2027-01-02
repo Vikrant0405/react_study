@@ -20,5 +20,5 @@ body {
   display: flex;
   background-color: lightseagreen;
   justify-content: space-between;
-  align-items: cent;
+  align-items: center;
 }
