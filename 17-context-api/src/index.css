@@ -19,5 +19,5 @@ body {
 .nav{
   display: flex;
   background-color: lightseagreen;
-  justify-content: sp;
+  justify-content: space-between;
 }
