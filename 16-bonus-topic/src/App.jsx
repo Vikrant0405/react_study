@@ -7,7 +7,7 @@ const App = () => {
   return (
     <div>
       <h1>Theme is {theme}</h1>
-      <Navbar theme= />
+      <Navbar theme= {}/>
     </div>
   )
 }
