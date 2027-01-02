@@ -3,7 +3,7 @@ import { useState } from "react";
 const App = () => {
 
   const 
-    return (
+  return (
     <div>
       <h1>Theme is light</h1>
       
