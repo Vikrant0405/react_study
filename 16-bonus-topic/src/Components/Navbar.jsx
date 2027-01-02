@@ -3,7 +3,7 @@ import React from 'react'
 const Navbar = () => {
   return (
     <div>
-        <button>Change</button>
+        <button>Change Th</button>
       
     </div>
   )
