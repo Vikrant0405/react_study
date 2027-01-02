@@ -1,8 +1,6 @@
 import React from 'react'
 import { useState } from "react";
-const App = () => {
-
-  usestatesnipped
+const App 
   return (
     <div>
       <h1>Theme is light</h1>
