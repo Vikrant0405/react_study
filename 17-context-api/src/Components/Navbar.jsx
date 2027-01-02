@@ -1,7 +1,7 @@
 import React from 'react'
 import Nav2 from './Nav2'
 
-const Navbar = (propd) => {
+const Navbar = (props) => {
   return (
     <div className='nav'>
       <h2>Cocsit</h2>
