@@ -1,6 +1,6 @@
 import React from 'react'
 
-const Navbar = (p) => {
+const Navbar = (pr) => {
   return (
     <div>
         <button>Change Theme</button>
