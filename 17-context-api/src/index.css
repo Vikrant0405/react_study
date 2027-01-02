@@ -26,6 +26,6 @@ body {
 
 .nav2{
   display: flex;
-  gap: 8px;
+  gap: px;
   align-items: center;
 }
