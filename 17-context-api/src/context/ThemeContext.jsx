@@ -3,7 +3,7 @@ import React from 'react'
 const ThemeContext = () => {
   return (
     <div>
-      t
+      const context = useContext(contextValue)
     </div>
   )
 }
