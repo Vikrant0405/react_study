@@ -1,12 +1,13 @@
 import React from 'react'
 import { useState } from "react";
+import Navbar from './Components/Navbar';
 const App = () => {
 
   const [theme , setTheme] = useState('light')
   return (
     <div>
       <h1>Theme is {theme}</h1>
-      <Nab
+      <Navbar/>
     </div>
   )
 }
