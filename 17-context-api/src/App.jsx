@@ -7,7 +7,7 @@ const App = () => {
   const [theme, settheme] = useState('light')
   return (
     <div>
-      <Navbar/>
+      <Navbar theme/>
     </div>
   )
 }
