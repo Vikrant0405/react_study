@@ -5,7 +5,7 @@ const Navbar = (props) => {
     <div>
         <h2>{props.theme}</h2>
         <button onClick={()=> {
-          CSSStyleProperties.se
+          CSSStyleProperties.settheme
         }}>Change Theme</button>
       
     </div>
