@@ -4,6 +4,7 @@ const Navbar = () => {
   return (
     <div className='nav'>
       <h2>Cocsit</h2>
+      
     </div>
   )
 }
