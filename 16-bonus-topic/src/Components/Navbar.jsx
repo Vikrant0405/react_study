@@ -4,7 +4,7 @@ const Navbar = (props) => {
   return (
     <div>
         <h2>{props.theme}</h2>
-        <button onClick={}>Change Theme</button>
+        <button onClick={()}>Change Theme</button>
       
     </div>
   )
