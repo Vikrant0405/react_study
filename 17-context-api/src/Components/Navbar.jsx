@@ -5,7 +5,7 @@ const Navbar = (props) => {
   return (
     <div className='nav'>
       <h2>Cocsit</h2>
-      <Nav2 {theme ={props,the}}/>
+      <Nav2 {theme ={props,theme}}/>
     </div>
   )
 }
