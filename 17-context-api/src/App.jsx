@@ -4,7 +4,7 @@ import { useState } from 'react'
 
 const App = () => {
 
-  const [theme, settheme] = useState(li)
+  const [theme, settheme] = useState('')
   return (
     <div>
       <Navbar/>
