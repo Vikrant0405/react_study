@@ -1,9 +1,11 @@
-import React, { memo } from 'react'
+import React from 'react'
 
 const Navbar = () => {
   return (
-    <div>Navbar</div>
+    <div>
+      
+    </div>
   )
 }
 
-export default memo(Navbar)
+export default Navbar
