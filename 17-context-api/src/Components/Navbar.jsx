@@ -2,7 +2,7 @@ import React from 'react'
 
 const Navbar = () => {
   return (
-    <div class>
+    <div className='nav'>
       
     </div>
   )
