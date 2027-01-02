@@ -4,7 +4,7 @@ import { useState } from 'react'
 
 const App = () => {
 
-  useState
+  useStates
   return (
     <div>
       <Navbar/>
