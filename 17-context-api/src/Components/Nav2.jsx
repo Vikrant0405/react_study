@@ -7,6 +7,7 @@ const Nav2 = (props) => {
         <h4>About</h4>
         <h4>Contact</h4>
         <h4>Services</h4>
+        {}
       
     </div>
   )
